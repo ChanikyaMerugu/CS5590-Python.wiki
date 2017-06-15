@@ -25,7 +25,7 @@ In this program, I imported a random function from the python library and genera
 
 ![](https://github.com/ChanikyaMerugu/CS5590-Python/blob/master/Python%20screenshots/Guess1.JPG)
 ![](https://github.com/ChanikyaMerugu/CS5590-Python/blob/master/Python%20screenshots/guess2.JPG)
-1[](https://github.com/ChanikyaMerugu/CS5590-Python/blob/master/Python%20screenshots/guess3.JPG)
+![](https://github.com/ChanikyaMerugu/CS5590-Python/blob/master/Python%20screenshots/guess3.JPG)
 
 
 
