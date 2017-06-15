@@ -5,4 +5,4 @@ In this program, I requested a number from the user and verified it whether it i
 **Screenshots of Code and Output:**
 
 ![](https://github.com/ChanikyaMerugu/CS5590-Python/blob/master/Python%20screenshots/Capture.JPG)
-![](
+![](https://github.com/ChanikyaMerugu/CS5590-Python/blob/master/Python%20screenshots/evenodd2.JPG)
