@@ -1,1 +1,6 @@
-Welcome to the CS5590-Python wiki!
+### 1. Write a python program to 
+### a. Check whether a number input by the user is even or odd
+In this program, I requested a number from the user and verified it whether it is EVEN or ODD. Here I divided the input by 2 and verified the even/odd based on its remainder and printed it.
+
+**Screenshots of Code and Output:**
+
