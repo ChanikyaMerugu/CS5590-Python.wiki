@@ -4,8 +4,8 @@ In this program, I requested a number from the user and verified it whether it i
 
 **Screenshots of Code and Output:**
 
-![](https://github.com/ChanikyaMerugu/CS5590-Python/blob/master/Python%20screenshots/Capture.JPG)
-![](https://github.com/ChanikyaMerugu/CS5590-Python/blob/master/Python%20screenshots/evenodd2.JPG)
+![](https://github.com/ChanikyaMerugu/CS5590-Python/blob/master/Assignment-1/Capture.JPG)
+![](https://github.com/ChanikyaMerugu/CS5590-Python/blob/master/Assignment-1/evenodd2.JPG)
 
 ### b. Find the perimeter of a rectangle:
 
@@ -13,8 +13,8 @@ In this program, I requested the inputs like length and breadth of a rectangle. 
 
 **Screenshots of Code and Output:**
 
-![](https://github.com/ChanikyaMerugu/CS5590-Python/blob/master/Python%20screenshots/Perimeter1.JPG)
-![](https://github.com/ChanikyaMerugu/CS5590-Python/blob/master/Python%20screenshots/perimeter2.JPG)
+![](https://github.com/ChanikyaMerugu/CS5590-Python/blob/master/Assignment-1/Perimeter1.JPG)
+![](https://github.com/ChanikyaMerugu/CS5590-Python/blob/master/Assignment-1/perimeter2.JPG)
 
 
 ### b. Number Guessing Game:
@@ -23,7 +23,7 @@ In this program, I imported a random function from the python library and genera
 
 **Screenshots of Code and Output:**
 
-![](https://github.com/ChanikyaMerugu/CS5590-Python/blob/master/Python%20screenshots/Guess1.JPG)
+![](https://github.com/ChanikyaMerugu/CS5590-Python/blob/master/Assignment-1/Guess1.JPG)
 ![](https://github.com/ChanikyaMerugu/CS5590-Python/blob/master/Assignment-1/Guess1.JPG)
 ![](https://github.com/ChanikyaMerugu/CS5590-Python/blob/master/Assignment-1/guess3.JPG)
 
