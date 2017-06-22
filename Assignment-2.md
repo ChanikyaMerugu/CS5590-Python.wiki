@@ -16,6 +16,13 @@ In this program I used the <'set'> string in order to get all the alphabets and 
 ![](https://github.com/ChanikyaMerugu/CS5590-Python/blob/master/Assignment-2/ASSignmnet-2%20Screens/code%203-3.JPG)
 ![](https://github.com/ChanikyaMerugu/CS5590-Python/blob/master/Assignment-2/ASSignmnet-2%20Screens/code3-4.JPG)
 
+### program to find those numbers which are divisible by 7 and multiple of 5, between 1500 and 2700
+
+In this program, User is asked twice to enter the lower and upper digits. I used a for loop and repeated the loop for "higher-lower" no of times and verified whether both the numbers are divisible by 7 and 5 or not. And if the condition satisfies the number is printed else not.
+
+![](https://github.com/ChanikyaMerugu/CS5590-Python/blob/master/Assignment-2/ASSignmnet-2%20Screens/code%202-1.JPG)
+![](https://github.com/ChanikyaMerugu/CS5590-Python/blob/master/Assignment-2/ASSignmnet-2%20Screens/code%202-2.JPG)  
+
 
 
 
