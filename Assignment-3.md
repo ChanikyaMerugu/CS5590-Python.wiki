@@ -2,7 +2,7 @@
 
 In this program, I asked the user to give a string and I converted the given string to list and tuple using for loop condition and append operations. Now I printed the above list and tuple.
 
-![](https://github.com/ChanikyaMerugu/CS5590-Python/blob/master/LAB3/Documentation/2.JPG)
+![](https://github.com/ChanikyaMerugu/CS5590-Python/blob/master/LAB3/Documentation/2nd.JPG)
 
 
 ### Program to sort a tuple in increasing order...
