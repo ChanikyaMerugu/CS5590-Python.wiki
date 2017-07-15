@@ -1,4 +1,4 @@
-### Python : Management System of UMKC library
+### Python : Management System 
 
 ![](https://github.com/ChanikyaMerugu/CS5590-Python/blob/master/LAB5/Documentation/M1.JPG)
 
